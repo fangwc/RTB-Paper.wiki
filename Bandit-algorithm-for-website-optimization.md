@@ -11,3 +11,4 @@ page 27
 * 每个手臂的回报率不一样，并且只有通过实验才能知道。
 ### epsilon-Greedy Algorithm
 * 设置一定概率e，如果随机数大于e，选择最佳手臂；否则，生成一个随机数，随机选择手臂。更新被选择手臂的value
+* 当 e = 1， 则完全explore，当 e = 0， 则完全explation
